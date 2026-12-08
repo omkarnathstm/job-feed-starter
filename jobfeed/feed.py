@@ -54,7 +54,9 @@ def search(jobs, city=None, role_contains=None, fresher_only=True):
             continue
 
         if city:
-            if normalize_city(job["city"]).casefold() != normalize_city(city).casefold():
+            job_city = normalize_city(job["city"]).casefold()
+            search_city = city.strip().casefold()
+            if search_city not in job_city:
                 continue
 
         if role_contains:
