@@ -23,7 +23,7 @@ function App() {
         if (query.trim()) params.set("q", query.trim());
 
         const response = await fetch(
-          `http://127.0.0.1:5001/jobs?${params.toString()}`
+          `https://job-feed-api-c9vp.onrender.com/jobs?${params.toString()}`
         );
 
         if (!response.ok) {
