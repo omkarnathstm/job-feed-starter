@@ -1,0 +1,32 @@
+
+:root {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172033;
+  background: #f7f8fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  display: block;
+  color: #172033;
+}
+
+input {
+  color: #172033;
+}
+
+input::placeholder {
+  color: #8a90a0;
+  opacity: 1;
+}
